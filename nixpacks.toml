@@ -1,0 +1,9 @@
+# Railway / Nixpacks: Python + ffmpeg untuk yt-dlp
+[phases.setup]
+nixPkgs = ["python312", "ffmpeg"]
+
+[phases.install]
+cmds = ["python -m pip install -r requirements.txt"]
+
+[start]
+cmd = "python bot.py"

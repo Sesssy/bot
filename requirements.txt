@@ -1,0 +1,4 @@
+# Gratis & open source. Install: pip install -r requirements.txt
+# (ffmpeg juga perlu ada untuk menggabung video+audio dan konversi mp3)
+yt-dlp
+gallery-dl
